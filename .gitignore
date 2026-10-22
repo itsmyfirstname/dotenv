@@ -1,3 +1,4 @@
+.worktrees/
 go/
 dconf/
 *.mimetypes
