@@ -14,14 +14,6 @@ vim.o.smartcase = true
 -- this a a symbol: >= not a > then =
 vim.g.have_nerd_font = true
 
--- Sync clipboard between OS and Neovim.
---  Schedule the setting after `UiEnter` because it can increase startup-time.
---  Remove this option if you want your OS clipboard to remain independent.
---  See `:help 'clipboard'`
-vim.schedule(function()
-  vim.o.clipboard = "unnamedplus"
-end)
-
 -- if performing an operation that would fail due to unsaved changes in the buffer (like `:q`),
 -- instead raise a dialog asking if you wish to save the current file(s)
 -- See `:help 'confirm'`
@@ -44,5 +36,6 @@ vim.keymap.set("n", "<leader>ai", "<cmd>Anchor import<cr>", { desc = "[a]nchors:
 vim.keymap.set("n", "<leader>aI", "<cmd>Anchor import all<cr>", { desc = "[a]nchors: [I]mport all unlinked anchors" })
 vim.keymap.set("n", "<leader>ar", "<cmd>Anchor relink<cr>", { desc = "[a]nchors: [r]elink orphaned entries" })
 
+require("config.clipboard")
 require("config.autocommands")
 require("config.lazy")
