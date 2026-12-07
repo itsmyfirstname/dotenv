@@ -44,4 +44,5 @@ vim.keymap.set("n", "<leader>ai", "<cmd>Anchor import<cr>", { desc = "[a]nchors:
 vim.keymap.set("n", "<leader>aI", "<cmd>Anchor import all<cr>", { desc = "[a]nchors: [I]mport all unlinked anchors" })
 vim.keymap.set("n", "<leader>ar", "<cmd>Anchor relink<cr>", { desc = "[a]nchors: [r]elink orphaned entries" })
 
+require("config.autocommands")
 require("config.lazy")
