@@ -15,6 +15,6 @@ This is a config only repository. Scripts should be kept minimial, and apply to 
 
 
 ## Guardrails
-1. NO GIT COMMANDS
+1. NO GIT COMMANDS that modify the remote without the user knowing. 
 
 

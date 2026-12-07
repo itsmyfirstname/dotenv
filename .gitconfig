@@ -13,3 +13,9 @@
 	review = "difftool -y"
 	acp = "!f() { if [ $# -eq 0 ]; then echo 'usage: git acp \"commit message\"'; return 1; fi; git add -A && git commit -m \"$*\" && git push; }; f"
 	nb = "switch -c"
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
